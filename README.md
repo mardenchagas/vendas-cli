@@ -42,6 +42,10 @@ Após a instalação, o comando `vendas-cli` fica disponível no terminal.
 
 ## Uso
 
+> Nos exemplos abaixo, `vendas.csv` é apenas um placeholder — use o caminho do
+> seu arquivo CSV. Para testar na hora, há um arquivo de exemplo no repositório
+> (veja "teste rápido" logo após os exemplos).
+
 ```bash
 # relatório em texto (formato padrão)
 vendas-cli vendas.csv
